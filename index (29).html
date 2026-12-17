@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Page indépendante d'information et simulateur ClickBaitPays pour Jacques, Apollo59.">
+  <title>ClickBaitPays • Apollo59</title>
+  <style>
+:root{--ink:#17243a;--navy:#0b1528;--deep:#101e37;--indigo:#6d63ec;--mint:#b6f4ce;--muted:#657488;--line:#e2e8f0;--paper:#f7f9fc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0;font:16px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif;color:var(--ink);background:#fff}h1,h2,h3,p{margin:0}a{color:inherit}button,input,select{font:inherit}button,a,input,select,summary{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #8277ef;outline-offset:3px}button{cursor:pointer}.shell{max-width:1180px;width:calc(100% - 64px);margin-inline:auto}.header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:14px;padding-bottom:14px}.brand{display:flex;text-decoration:none;align-items:center;gap:12px;font-weight:840;letter-spacing:-.05em;line-height:1.04;font-size:23px}.mark{display:grid;place-items:center;background:var(--navy);color:var(--mint);width:46px;height:46px;border-radius:12px;font-size:30px;font-weight:900}.brand-accent{color:#655cdb}.brand small{display:block;color:#65758a;font-size:9.5px;font-weight:750;letter-spacing:.11em;margin-top:5px}.nav nav{display:flex;gap:23px;align-items:center}.nav nav a{text-decoration:none;color:#405066;font-weight:600;font-size:14px}.nav nav a:hover{color:#6251d8}.nav-cta{padding:10px 20px;text-decoration:none;background:var(--navy);color:#fff;border-radius:9px;font-weight:700;font-size:14px}
+.hero{background:radial-gradient(ellipse at 78% 12%,#293861 0,transparent 58%),linear-gradient(130deg,#0b1528,#111b37 70%);color:white;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(187,207,255,.09);border-radius:50%;right:-200px;bottom:-260px;pointer-events:none}.hero-layout{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;padding-block:72px;align-items:center}.identity{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:650;color:#d4d7e9;letter-spacing:.03em}.identity-dot{width:8px;height:8px;background:var(--mint);border-radius:50%}h1{font-size:clamp(42px,5vw,71px);line-height:1.06;letter-spacing:-.052em;margin-block:22px 22px}h1 em{font-style:normal;color:var(--mint)}.hero-copy>p{color:#c4cce1;max-width:570px;font-size:18px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 16px}.button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:750;padding:12px 19px;border-radius:9px;min-height:48px;line-height:1.25;text-align:center}.primary{background:var(--mint);color:#102d25}.primary:hover{background:#d2f9e1}.outline{border:1px solid #647394;color:white;background:transparent}.outline:hover{background:#243554}.secondary{border:1px solid #b6bed0;color:var(--ink);background:white}.secondary:hover{border-color:var(--indigo);color:var(--indigo)}.hero-copy .risk-small{font-size:13px;color:#b1bad3;max-width:520px}
+.cycle-card{padding:26px;border:1px solid rgba(255,255,255,.17);background:rgba(255,255,255,.075);box-shadow:0 20px 60px rgba(0,0,0,.2);border-radius:17px;backdrop-filter:blur(8px)}.card-top{display:flex;justify-content:space-between;align-items:center;color:#c5cde5;font-size:12px;font-weight:750;letter-spacing:.09em}.mini-pill{font-weight:550;letter-spacing:0;border:1px solid #7e88a4;border-radius:20px;padding:3px 10px}.cycle-card h2{margin-top:15px;margin-bottom:16px;font-size:23px;letter-spacing:-.025em}.cycle-card label{font-size:14px;color:#d2daee;display:block;margin-bottom:7px}.cycle-card select{appearance:none;width:100%;background:#172841 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='m5 7 5 5 5-5' fill='none' stroke='%23dce4ef' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") right 12px center no-repeat;border:1px solid #667696;color:#fff;padding:11px 40px 11px 13px;border-radius:8px}.cycle-card .checkbox{display:flex;align-items:center;gap:8px;margin-top:12px}.checkbox input{accent-color:#b6f4ce;width:17px;height:17px}.metric-row{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #485675;margin:20px 0;padding-top:18px;gap:12px}.metric-row span{display:block;color:#c4cee1;font-size:13px}.metric-row strong{display:block;font-size:clamp(20px,2.1vw,30px);letter-spacing:-.045em;line-height:1.25;margin-top:5px}.metric-row strong small{font-size:12px;font-weight:600;letter-spacing:0}.metric-row>div:last-child strong{color:var(--mint)}.timeline{display:flex;overflow:hidden;border-radius:7px;height:38px;gap:3px;font-size:13px;font-weight:700;color:#172734}.timeline div{display:grid;place-items:center}.click-part{flex:12;background:var(--mint)}.hold-part{flex:7;background:#a6a0fa}.timeline-label{display:flex;justify-content:space-between;font-size:12px;color:#d2d7e5;margin-top:9px}.cycle-bottom{font-size:12px;color:#bdc6da;border-top:1px solid #485675;margin-top:17px;padding-top:14px}
+.section{padding:65px 0}.eyebrow{display:block;color:#6557d8;font-size:12px;font-weight:850;letter-spacing:.1em;margin-bottom:8px}.section-heading{display:flex;gap:35px;align-items:flex-end;justify-content:space-between;margin-bottom:24px}.section-heading h2,.sponsor-card h2{font-size:clamp(29px,3.8vw,40px);line-height:1.16;letter-spacing:-.045em}.section-heading p{max-width:420px;color:var(--muted);font-size:15px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.steps article{border:1px solid var(--line);border-radius:14px;padding:24px;background:white}.step-icon{display:inline-block;font-size:14px;color:#6457cc;font-weight:800;margin-bottom:17px}.steps h3{font-size:20px;margin-bottom:8px;line-height:1.3}.steps p{color:#5d6b7b}.note{margin-top:17px;padding:17px 20px;background:#eef7f3;border-left:4px solid #428a75;border-radius:9px;color:#315b50;font-size:15px}
+.simulator-section{background:#f1f4fa}.sim-intro{color:#5d697d;max-width:830px;margin-bottom:22px}.embed{border:1px solid #d5deeb;overflow:hidden;border-radius:14px;background:white;box-shadow:0 13px 35px rgba(20,40,65,.06)}.embed-bar{display:flex;align-items:center;padding:13px 16px;gap:14px;border-bottom:1px solid #dde4ee;color:#526278;font-size:13px;font-weight:700;background:#fff}.dots{display:flex;gap:5px}.dots i{display:block;width:8px;height:8px;border-radius:50%;background:#a3afd3}.dots i:nth-child(2){background:#b1b8c5}.dots i:nth-child(3){background:#90c7aa}.embed iframe{width:100%;display:block;border:0;height:1120px;background:#fff}.fallback{color:#63738b;font-size:14px;margin-top:12px}.fallback a{color:#5043bd;font-weight:650;text-decoration:underline}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px}table{width:100%;border-collapse:collapse;min-width:660px;font-variant-numeric:tabular-nums}thead{background:#eef1f7}th,td{text-align:right;padding:15px 19px;border-bottom:1px solid #e6ebf0}th{font-size:14px;color:#526078}th:first-child,td:first-child{text-align:left}tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#f9fbfd}.level-chip{display:inline-block;padding:4px 11px;color:#4839a9;background:#eeeaff;border-radius:6px;font-weight:800;white-space:nowrap}td:last-child{font-weight:650;color:#215e4e}.fineprint{font-size:13px;color:#647286;margin-top:14px}.tutorial{background:#f8fafc}.guide-list{display:grid;gap:11px}.guide-list details{background:white;border:1px solid var(--line);border-radius:10px;padding:16px 21px}.guide-list summary{cursor:pointer;font-weight:750}.guide-list p{margin-top:10px;padding-left:17px;color:#546277;max-width:790px}.sponsor-card{border:1px solid #dfe5ee;border-radius:19px;padding:30px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;background:#f8fbff}.sponsor-card p{max-width:640px;margin-block:12px;color:#5a687b}.link-field{display:flex;align-items:stretch;width:100%;max-width:650px;margin-block:20px 8px;gap:8px}.link-field input{padding:11px;border:1px solid #cbd6e7;border-radius:8px;min-width:0;flex:1;background:#fff;color:#2d3f57;font-size:14px}.link-field button{background:#1b2b48;color:#fff;font-weight:700;border:0;border-radius:8px;padding:0 17px}.sponsor-card .primary{background:var(--navy);color:white;margin-top:10px}.sponsor-card .primary:hover{background:#273c61}.qr{max-width:175px;text-align:center;font-size:13px;color:#5d6d83}.qr img{width:100%;height:auto;border-radius:9px;border:1px solid #dce5eb;display:block;margin-bottom:8px}#copy-status{font-size:13px;color:#315b50}.risk-section{background:#ecf0f7;border-top:1px solid #dfe6f0;padding-block:30px}.risk-section h2{font-size:20px;margin-bottom:7px}.risk-section p{color:#576781;font-size:14px;max-width:970px}footer{background:var(--navy);color:#c4cfdf;padding:22px 0;font-size:13px}.footer-layout{display:flex;justify-content:space-between;gap:12px}footer a{color:#fff;text-decoration:underline}
+@media(max-width:900px){.hero-layout{gap:26px}.nav nav{gap:12px}.nav nav a{font-size:13px}.nav{gap:14px}.section{padding:48px 0}.shell{width:calc(100% - 40px)}.hero-layout{padding-block:52px}.card-top{font-size:11px}}
+@media(max-width:690px){.shell{width:calc(100% - 30px)}.nav{flex-wrap:wrap;gap:10px;padding-block:11px}.brand{font-size:20px}.mark{width:40px;height:40px;font-size:26px}.nav nav{order:3;flex:0 0 100%;overflow:auto;gap:15px;padding-top:4px;padding-bottom:2px;white-space:nowrap}.nav-cta{padding:8px 14px}.hero-layout{grid-template-columns:1fr;gap:28px;padding-block:40px}.hero-copy>p{font-size:16px}.hero-actions{flex-direction:column;align-items:stretch}.cycle-card{padding:20px}.section-heading{align-items:flex-start;flex-direction:column;gap:13px}.steps{grid-template-columns:1fr}.steps article{padding:20px}.step-icon{margin-bottom:10px}.embed iframe{height:1250px}.sponsor-card{grid-template-columns:1fr;padding:20px;gap:22px}.qr{width:155px;justify-self:center}.footer-layout{flex-direction:column}.section-heading .button{width:100%}html{scroll-padding-top:115px}.cycle-card h2{font-size:23px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+</style>
+  
+</head>
+<body>
+  <header class="header">
+    <div class="shell nav">
+      <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+        <span class="mark" aria-hidden="true">A</span><span>APOLLO<span class="brand-accent">59</span><small>ESPACE CLICKBAITPAYS</small></span>
+      </a>
+      <nav aria-label="Navigation principale">
+        <a href="#fonctionnement">Fonctionnement</a><a href="#simulateur">Simulateur</a><a href="#campagnes">Campagnes</a><a href="#contact">Parrainage</a>
+      </nav>
+      <a class="nav-cta" href="#simulateur">Simuler</a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="accueil">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <div class="identity"><span class="identity-dot"></span> Espace indépendant de Jacques • apollo59</div>
+          <h1>Comprendre avant<br>de <em>se lancer.</em></h1>
+          <p>Les informations utiles sur ClickBaitPays, les campagnes et le simulateur de Michel, réunies dans un seul espace francophone.</p>
+          <div class="hero-actions"><a class="button primary" href="#simulateur">Accéder au simulateur</a><a class="button outline" href="#fonctionnement">Comment ça fonctionne</a></div>
+          <p class="risk-small">Les montants sont des projections, pas des revenus garantis. Le capital engagé peut être perdu.</p>
+        </div>
+        <div class="cycle-card" id="quick">
+          <div class="card-top"><span>APERÇU D'UN CYCLE</span><span class="mini-pill">Hypothèse</span></div>
+          <h2>Choisir une campagne</h2>
+          <label for="level">Niveau de campagne</label>
+          <select id="level"><option value="1">Level 1</option><option value="2">Level 2</option><option value="3">Level 3</option><option value="4">Level 4</option><option value="5">Level 5</option><option value="6">Level 6</option><option value="7">Level 7</option></select>
+          <label class="checkbox"><input type="checkbox" id="activation" checked> Première activation du niveau</label>
+          <div class="metric-row"><div><span>Coût à engager</span><strong id="cost">14,00 <small>USDT</small></strong></div><div><span>Retour théorique</span><strong id="gross">17,17 <small>USDT</small></strong></div></div>
+          <div class="timeline"><div class="click-part">12 jours</div><div class="hold-part">7 jours</div></div>
+          <div class="timeline-label"><span>Clics quotidiens : <b id="clicks">3</b></span><span>Holding</span></div>
+          <div class="cycle-bottom">19 jours théoriques • hors délai éventuel de versement<span id="extrap" hidden> · Level 6/7 : extrapolation non confirmée.</span></div>
+        </div>
+      </div>
+    </section>
+    <section id="fonctionnement" class="section">
+      <div class="shell">
+        <div class="section-heading"><div><span class="eyebrow">LE PRINCIPE</span><h2>Le cycle d'une campagne</h2></div><p>Modalités communiquées par le programme ; à vérifier avant tout engagement.</p></div>
+        <div class="steps">
+          <article><span class="step-icon">01</span><h3>Choisir un niveau</h3><p>Consulter le prix, les frais de première activation et les conditions du niveau.</p></article>
+          <article><span class="step-icon">02</span><h3>Effectuer les clics</h3><p>Le cycle annoncé comporte 12 jours de clics, avec un nombre variable selon le niveau.</p></article>
+          <article><span class="step-icon">03</span><h3>Attendre le holding</h3><p>Les fonds restent théoriquement en attente 7 jours. Leur disponibilité effective n'est pas assurée.</p></article>
+        </div>
+        <div class="note"><strong>À retenir :</strong> trois campagnes actives maximum. Selon la communication reproduite dans le simulateur de Michel, les campagnes en holding ne comptent pas dans cette limite. Le rachat dépend du solde disponible.</div>
+      </div>
+    </section>
+    <section class="section simulator-section" id="simulateur">
+      <div class="shell">
+        <div class="section-heading"><div><span class="eyebrow">VOTRE OUTIL</span><h2>Le simulateur de Michel</h2></div><a class="button secondary" href="https://clickbaitpays-france.github.io/simulateur-clickbaitpays/" target="_blank" rel="noopener noreferrer">Ouvrir en plein écran</a></div>
+        <p class="sim-intro">Le simulateur original permet de comparer les scénarios de rachat et la durée des cycles. Les résultats restent purement théoriques.</p>
+        <div class="embed"><div class="embed-bar"><span class="dots"><i></i><i></i><i></i></span><span>Simulateur ClickBaitPays France</span></div><iframe title="Simulateur de Michel – ClickBaitPays" src="https://clickbaitpays-france.github.io/simulateur-clickbaitpays/" loading="lazy" referrerpolicy="no-referrer"></iframe></div>
+        <p class="fallback">Si l'affichage intégré est indisponible sur votre appareil, <a href="https://clickbaitpays-france.github.io/simulateur-clickbaitpays/" target="_blank" rel="noopener noreferrer">ouvrez le simulateur original dans un nouvel onglet</a>.</p>
+      </div>
+    </section>
+    <section class="section" id="campagnes">
+      <div class="shell">
+        <div class="section-heading"><div><span class="eyebrow">LES NIVEAUX</span><h2>Comparer les campagnes</h2></div><p>Montants indicatifs en USDT, repris des informations communiquées à Michel.</p></div>
+        <div class="table-wrap">
+          <table><thead><tr><th>Niveau</th><th>Campagne</th><th>Activation*</th><th>Clics / jour</th><th>Retour théorique (12 j)</th></tr></thead><tbody id="levels"></tbody></table>
+        </div>
+        <p class="fineprint">* Première activation du niveau, selon les modalités communiquées. Frais de retrait, délais et risques de perte non déduits des retours affichés. Les montants des niveaux 6 et 7 sont des extrapolations non confirmées. Vérifiez les conditions de la plateforme.</p>
+      </div>
+    </section>
+    <section class="section tutorial">
+      <div class="shell">
+        <div class="section-heading"><div><span class="eyebrow">MODE D'EMPLOI</span><h2>Utiliser le simulateur</h2></div></div>
+        <div class="guide-list">
+          <details open><summary>1. Renseigner sa situation de départ</summary><p>Choisissez le niveau et saisissez le montant disponible, ainsi que les campagnes déjà en cours lorsque ces options sont présentes.</p></details>
+          <details><summary>2. Tester les deux modes de rachat</summary><p>Comparez les rachats à 12 ou 19 jours et observez les montants mobilisés. N'interprétez pas les projections comme des paiements effectivement reçus.</p></details>
+          <details><summary>3. Vérifier les informations avant d'agir</summary><p>Contrôlez le solde réel et les conditions. Ne partagez jamais de mot de passe, code PIN ou phrase de récupération, et ne vous fiez pas aux sollicitations de faux administrateurs.</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contact">
+      <div class="shell sponsor-card">
+        <div><span class="eyebrow">PARRAINAGE</span><h2>Jacques – Apollo59</h2><p>Le lien ci-dessous contient le pseudo de parrainage apollo59. Le parrain peut percevoir une commission liée aux activités de ses filleuls.</p><div class="link-field"><input readonly id="ref" aria-label="Lien de parrainage" value="https://clickbaitpays.me/?ref=apollo59"><button id="copy" type="button">Copier</button></div><span id="copy-status" role="status" aria-live="polite"></span><a class="button primary" href="https://clickbaitpays.me/?ref=apollo59" target="_blank" rel="noopener noreferrer">Ouvrir le lien de parrainage</a></div>
+        <div class="qr"><img src="data:image/png;base64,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" alt="QR code du lien de parrainage Apollo59" width="370" height="370"><span>Scanner le lien Apollo59</span></div>
+      </div>
+    </section>
+    <section class="risk-section"><div class="shell"><h2>Important</h2><p>Ce site est indépendant et ne représente pas la direction de ClickBaitPays. Les simulations sont hypothétiques et ne garantissent pas la disponibilité des fonds ni les retraits. Il existe un risque de perte totale du capital engagé. Vérifiez notamment le fonctionnement de la plateforme, ses conditions et sa fiabilité avant toute décision.</p></div></section>
+  </main>
+  <footer><div class="shell footer-layout"><span>© 2026 Apollo59 • Espace d'information indépendant</span><a href="#accueil">Retour en haut</a></div></footer>
+<script>
+const levels=[
+{price:13,fee:1,clicks:3,gross:17.17},{price:77,fee:7,clicks:3,gross:101.74},{price:150,fee:15,clicks:3,gross:194.40},{price:300,fee:30,clicks:5,gross:388.80},{price:600,fee:60,clicks:6,gross:777.60},{price:1200,fee:120,clicks:10,gross:1555.20},{price:2400,fee:240,clicks:20,gross:3240}
+];
+const fmt=n=>n.toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2});
+const select=document.getElementById("level"),activation=document.getElementById("activation");
+function refresh(){const l=levels[Number(select.value)-1];document.getElementById("cost").innerHTML=fmt(l.price+(activation.checked?l.fee:0))+" <small>USDT</small>";document.getElementById("gross").innerHTML=fmt(l.gross)+" <small>USDT</small>";document.getElementById("clicks").textContent=l.clicks;document.getElementById("extrap").hidden=Number(select.value)<6;}
+select.addEventListener("change",refresh);activation.addEventListener("change",refresh);refresh();
+const tbody=document.getElementById("levels");
+levels.forEach((v,i)=>{const tr=document.createElement("tr");tr.innerHTML="<td><span class='level-chip'>Level "+(i+1)+"</span></td><td>"+fmt(v.price)+"</td><td>"+fmt(v.fee)+"</td><td>"+v.clicks+"</td><td>"+fmt(v.gross)+"</td>";tbody.appendChild(tr);});
+document.getElementById("copy").addEventListener("click",async()=>{const input=document.getElementById("ref");const status=document.getElementById("copy-status");try{await navigator.clipboard.writeText(input.value);status.textContent="Lien copié.";}catch{input.select();status.textContent="Sélectionné : utilisez Ctrl+C pour copier.";}});
+
+</script>
+</body>
+</html>
